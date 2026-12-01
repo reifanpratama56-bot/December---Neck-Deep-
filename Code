@@ -1,0 +1,37 @@
+import sys
+import time
+
+def jalanin_lirik():
+    lirik = [
+        ("\nPain is never permanent ", 0.08, 0.2),
+        ("But tonight it's killing me ", 0.08, 0.8),
+        ("I hope you get your ballroom floor ", 0.084, 0.4),
+        ("You perfect house with rose red doors ", 0.084, 0.4),
+        ("I'm the last thing you'd remember ", 0.082, 0.4),
+        ("It's been a long, lonely December ", 0.082, 0.4),
+        ("I wish i'd known that less is more ", 0.082, 0.4), 
+        ("But i was passed out on the floor ", 0.082, 0.4),
+        ("And that's the last thing i remember ", 0.082, 0.4),
+        ("It's been a long, lonely December ", 0.082, 0.4),
+    
+           
+    ]
+
+    print("\n== December - Neckdeep ==")
+    time.sleep(0.1)
+
+    for baris_lagu, delay_karakter, delay_setelah in lirik:
+
+        # Efek mengetik per karakter
+        for karakter in baris_lagu:
+            print(karakter, end="")
+            sys.stdout.flush()
+            time.sleep(delay_karakter)
+
+        # Jeda mengikuti perpindahan nada/lirik
+        time.sleep(delay_setelah)
+        print("")
+
+    print("// Linda, i miss u")
+
+jalanin_lirik()
